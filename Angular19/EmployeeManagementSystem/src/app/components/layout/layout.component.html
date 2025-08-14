@@ -1,0 +1,16 @@
+<button mat-raised-button (click)="drawer.toggle()">Toggle drawer</button>
+
+
+<mat-drawer-container  id="side-bar-container">
+    <mat-drawer id="side-bar" #drawer [mode]="'side'">
+      <button mat-menu-item class="side-bar-btn" routerLink="/dashboard">Dashboard</button>
+      <button mat-menu-item class="side-bar-btn" routerLink="/employees">Employees</button>
+      <button mat-menu-item class="side-bar-btn" routerLink="/departments">Departments</button>
+      <button mat-menu-item class="side-bar-btn" routerLink="/projects">Projects</button>
+      <button mat-menu-item class="side-bar-btn" routerLink="/add employee">Add Employee</button>
+    </mat-drawer>
+    <mat-drawer-content>
+      <router-outlet></router-outlet>
+    </mat-drawer-content>
+</mat-drawer-container>
+

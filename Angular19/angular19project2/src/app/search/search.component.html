@@ -1,0 +1,19 @@
+<div id="videos-container">
+  <div *ngFor="let src of srcs">
+    <a id="video-with-descreption" [routerLink]="'/watch'">
+      <iframe
+        width="500"
+        height="300"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        referrerpolicy="strict-origin-when-cross-origin" 
+        [src]="src">
+      </iframe>
+    </a>
+    
+</div>
+</div>
+
+
+
+
+

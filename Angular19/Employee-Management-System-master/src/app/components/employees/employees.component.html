@@ -1,0 +1,46 @@
+<!-- <button [routerLink]="['/employee', 'Add']">Add Employee</button> -->
+<div id="table-container">
+  <table class="styled-table">
+    <caption>Employees Information</caption>
+    <thead> 
+      <tr>
+        @for (item of displayedColumns; track $index) {
+          <th>{{item}}</th>
+        }
+      </tr>
+        
+    </thead>
+    <tbody>
+      @for (item of employeesData; track $index) {
+        <tr (click)="getEmployeeById(item.employeeId)" >
+          <td>
+            {{item.employeeId}}
+          </td>
+          <td>
+            {{item.employeeName}}
+          </td>
+          <td>
+            {{item.contactNo}}
+          </td>
+          <td>
+            {{item.emailId}}
+          </td>
+          <td>
+            {{item.deptId}}
+          </td>
+          <td>
+            {{item.gender}}
+          </td>
+          <td>
+            {{item.role}}
+          </td>
+          <td>
+            {{item.createdDate}}
+          </td>
+        </tr>
+      }
+        
+    </tbody>
+</table>
+
+</div>

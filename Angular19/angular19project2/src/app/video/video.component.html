@@ -1,0 +1,11 @@
+<div *ngFor="let video of videos">
+    <a id="video-with-descreption" [routerLink]="'/watch'" (contextmenu)="sendVideo(video)" (click)="sendVideo(video)">
+        <video controls width="250">
+            <source [src]="video.src" type="video/webm" />
+        </video>
+        <span>{{video.discreption}}</span>
+    </a>
+</div>
+
+
+

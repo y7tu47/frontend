@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn JS</title>
+</head>
+<body>
+    <p>jfjshnhur  rjhdh hehdn</p>
+
+    <button>Act-once button</button>
+    <script>
+        "use strict";
+        let button = document.querySelector("button");
+        const log = () => console.log(1); 
+        // const promise = new Promise((resolve) => {
+        //     button.addEventListener("click", log);
+        //     resolve();
+        // });
+
+        // promise.then(() => {
+        //     button.removeEventListener("click", log); 
+        // });
+
+        button.removeEventListener("click", log);
+
+        button.addEventListener("click", log);
+
+
+
+        // function once() {
+        //     console.log(1);
+        //     console.log("Done.");
+        //     button.removeEventListener("click", once);
+        //     console.log(2);
+        // }
+        // button.addEventListener("click", once);
+    </script>
+
+    <script src="learnJs.js"></script>
+    <script src="a.js"></script>
+</body>
+</html>

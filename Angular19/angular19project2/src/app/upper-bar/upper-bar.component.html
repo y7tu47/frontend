@@ -1,0 +1,90 @@
+<!-- <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Angular19project2</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    
+<div id="upper-bar">
+
+    <div>
+        <button>nav</button>
+        <button>home</button>
+    </div>
+
+    <div id="center">
+        <div id="search-bar-with-search-btn">
+            <input id="search-bar" type="text" placeholder="Search">
+            <button id="search-btn">search</button>
+        </div>
+        <button>voice</button>
+    </div>
+   
+
+    <div id="right-part">
+        <div id="create-btn-with-drpdwn-content" >
+            <button id="create-btn" (click)="onCreateClicked()">+ create</button> 
+            <div id="dropdown-content" *ngIf="createBtnClicked == true">
+                <a href="#home">Upload Video</a>
+                <a href="#about">Go Live</a>
+            </div>
+        </div>
+        
+        <button>note</button>
+        <button>profile</button>
+    </div>
+
+    
+</div>
+</body>
+</html> -->
+
+<mat-toolbar id="tool-bar">
+    <div>
+        <button mat-icon-button class="example-icon" aria-label="Example icon-button with menu icon">
+            <mat-icon>menu</mat-icon>
+          </button>
+       
+          <span>YouTube</span>
+    </div>
+   
+ 
+    <div id="center">
+        <div id="search-bar-with-search-btn">
+            <input id="search-bar" type="text" placeholder="Search" [(ngModel)]="videoApi.search" [routerLink]="'/search'">
+            <button (click)="search()" mat-icon-button id="search-btn">
+                <mat-icon>search</mat-icon>
+            </button>
+        </div>
+        <button mat-icon-button >
+            <mat-icon>voice search</mat-icon>
+        </button>
+    </div>
+ 
+    <div>
+        <button mat-button [matMenuTriggerFor]="menu">+ create</button>
+        <mat-menu #menu="matMenu">
+        <button mat-menu-item>Item 1</button>
+        <button mat-menu-item>Item 2</button>
+        </mat-menu>
+   
+        <button mat-icon-button [matMenuTriggerFor]="menu">
+            <mat-icon>notifications </mat-icon>
+        </button>
+        <mat-menu #menu="matMenu">
+        <button mat-menu-item>Item 1</button>
+        <button mat-menu-item>Item 2</button>
+        </mat-menu>
+   
+        <button mat-button [matMenuTriggerFor]="menu">profile</button>
+        <mat-menu #menu="matMenu">
+        <button mat-menu-item>Item 1</button>
+        <button mat-menu-item>Item 2</button>
+        </mat-menu>
+    </div>
+  </mat-toolbar>
+

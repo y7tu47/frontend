@@ -1,0 +1,158 @@
+/* * {
+	box-sizing: border-box; 
+	margin: 0;
+	padding: 0;
+	font-family: Poppins, Helvetica Neue, Helvetica, Arial, sans-serif;
+	font-size: 14px;
+} */
+/* main {
+	align-items: center;
+	display: flex;
+	justify-content: center;
+} */
+
+/* div.row {
+	 display: flex;
+} */
+
+/* div.row input:nth-child(2){
+	margin-left:5px;
+} */
+
+/* div.form-container {
+    width: 100%;
+	background-color: rgb(255, 255, 255);
+	box-shadow: rgba(0, 0, 0, 0.1) 0px 15px 30px;
+	padding: 1%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+   
+} */
+
+/* select {
+	width: 100%;
+	margin: 30px;
+	padding: 1em;
+	margin-bottom: 1em; 
+	padding: 12px 19px;
+	border: 1px solid rgb(211, 221, 225);
+	border-radius: 4px;
+	background-color: rgb(255, 255, 255);
+	color: rgb(69, 85, 96);
+	transition: background-color 300ms ease-in-out 0s, color 300ms ease-in-out 0s;
+} */
+
+button {
+	color: white !important;
+	background-color: #009879;
+	width: 99%;
+	margin-bottom: 5px;
+	/* color: rgb(255, 255, 255);
+	background-color: #009879;
+	height: 38px;
+	padding: 0px 19px;
+	border:0;
+	border-radius: 4px;
+	line-height: 1;
+	user-select: none;
+	transition-duration: 200ms;
+	transition-property: color, background-color;
+	transition-timing-function: ease-in-out; */
+}
+button:hover {
+	cursor: pointer;
+	background: #03d4aa;
+}
+
+h1.title {
+  text-align: center;
+  color: white;
+}
+h1.title span {
+  background-color: #fff;
+  padding: 15px;
+}
+h1.title::after {
+  display: block;
+  content: "";
+  border: 1px solid #ccc;
+  margin-top: -0.5em;
+	margin-bottom:2em;
+}
+
+/* @media only screen and (max-width: 800px)  {
+  .row {
+     flex-direction: column;
+  }
+	div.row input:nth-child(2){
+			margin-left:0px;
+	}
+} */
+
+#delete-btn {
+	background-color: rgb(180, 6, 6);
+}
+
+#delete-btn:hover {
+	background-color: rgb(255, 22, 22);
+
+}
+
+#form-title {
+	/* height: 60px; */
+	background-color: #009879;
+	text-align: center;
+	border-radius: 10px;
+	color: white;
+	padding: 30px;
+}
+
+#form-background {
+	background-color: #009879;
+	width: 100%;
+	padding: 30px;
+	border-radius: 15px;
+}
+
+label {
+	color: white;
+}
+
+.full-width {
+	width: 100%;
+}
+
+#bottom {
+	display: flex;
+	justify-content: space-between;
+    gap: 15px;
+}
+
+#bottom-left {
+	flex: 50%;
+	/* width: 50%; */
+	/* border: 1px solid black; */
+	/* padding: 0px 20px 0px 0px; */
+}
+
+#bottom-right {
+	flex: 50%;
+	/* width: 50%; */
+	/* border: 1px solid black; */
+	/* padding: 0px 0px 20px 70px; */
+
+}
+
+.mat-form-field-style {
+	background-color: white;
+}
+
+.example-full-width {
+	width: 100%;
+}
+
+#btns-area {
+	display: flex;
+	flex-direction: column;
+}

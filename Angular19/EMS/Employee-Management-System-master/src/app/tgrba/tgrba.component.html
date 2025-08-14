@@ -1,0 +1,82 @@
+
+<div class="form-container">
+    <div id="form-background">
+        <form autocomplete="off" [formGroup]="newEmployeeFormGroup">
+            
+            <!-- <label *ngIf="employeeOperation === 'update'" for="name">Employee ID</label>
+            <div *ngIf="employeeOperation === 'update'" class="row">
+                <input formControlName="employeeId" type="number" placeholder="Employee ID" id="firstname">
+            </div> -->
+                    
+            <label for="name">Name</label>
+            <div class="row">
+                <input formControlName="employeeName" type="text" placeholder="Firstname" id="firstname">
+            </div>
+
+            <label for="name">contactNo</label>
+            <div class="row">
+                <input formControlName="contactNo" type="text" placeholder="contactNo" id="firstname">
+            </div>
+
+            <label for="email">Email Address</label>
+            <div>
+                <input formControlName="emailId" type="email" placeholder="Email" id="email" value="dfsg"> 
+            </div>
+
+            <label for="name">password</label>
+            <div class="row">
+                <input formControlName="password" type="password" placeholder="password" id="firstname">
+            </div>
+
+            <label for="name">gender</label>
+            <div class="row">
+                <input formControlName="gender" type="text" placeholder="gender" id="firstname">
+            </div>
+
+            <label for="name">role</label>
+            <div class="row">
+                <input formControlName="role" type="text" placeholder="role" id="firstname">
+            </div>
+
+            <label for="townborn">createdDate</label>
+            <div>
+                <input formControlName="createdDate" type="date" id="dateofbirth">
+
+            </div>
+                
+            <label for="country" >Parent Department:</label>
+            <div>
+                <mat-form-field>
+                    <mat-label>Favorite food</mat-label>
+                    <mat-select [(value)]="newfood.value"  [formControl]="newfood" (selectionChange)="onChange()">
+                      <!-- @for (food of foods; track food) {
+                        <mat-option [value]="food.value">{{food.value}}</mat-option>
+                      } -->
+                    </mat-select>
+                  </mat-form-field>
+            </div>
+            <label for="food">Favorite food:</label>
+            <select id="food" name="food">
+              <option value="pizza">Pizza</option>
+              <option value="sushi" selected>Sushi</option>
+              <option value="burger">Burger</option>
+            </select>
+
+            <!-- <label for="country">child Department:</label>
+            <div>
+                <select name="industry" formControlName="deptId">
+                    <option value="">-- Select --</option>
+                    @for (item of childDepartmentList; track $index) {
+                        <option [value]="item.childDeptId">{{item.departmentName}}</option>
+                    }
+                </select>
+            </div>
+            
+
+            <button (click)="employeeOperation === 'update' ? updateEmployee() : onAddEmployee()">Submit</button>
+            <button *ngIf="employeeOperation === 'update'" id="delete-btn" (click)="deleteEmployee()">Delete</button> -->
+
+        </form>
+    </div>
+
+</div>

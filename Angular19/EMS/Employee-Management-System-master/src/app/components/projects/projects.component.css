@@ -1,0 +1,35 @@
+* {
+    font-family: "Arial", sans-serif;
+}
+
+#table-header {
+background-color: #009879;
+color: white;
+}
+#table-title {
+    padding: 0 50% 0 50%;
+    font-weight: bold;
+}
+
+#table-container {
+    width: 80%;
+    margin: auto;
+    overflow-x: auto;
+}
+
+.table-row {
+    height: 40px;
+    border: 1px solid transparent !important;
+}
+
+#table-body:hover {
+    background-color: #03d4aa !important;
+}
+
+#table-body:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+
+.mat-mdc-row {
+    border-bottom: 1px solid transparent;
+}

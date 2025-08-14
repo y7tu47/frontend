@@ -1,0 +1,90 @@
+<mat-dialog-content>
+<form autocomplete="off" [formGroup]="newEmployeeFormGroup">
+
+    <!-- <div class="form-container">
+        <div id="form-background"> -->
+            <h1 id="form-title">{{employeeData?.employeeId === 0 ? 'Add Employee': 'Update Employee'}}</h1>
+                
+                <!-- <label *ngIf="employeeOperation === 'update'" for="name">Employee ID</label>
+                <div *ngIf="employeeOperation === 'update'" class="row">
+                    <input formControlName="employeeId" type="number" placeholder="Employee ID" id="firstname">
+                </div> -->
+                @for (field of formFields ; track $index) {
+                    <mat-form-field class="example-full-width" appearance="outline">
+                        <mat-label>{{ field.label }}</mat-label>
+                        <input
+                          matInput
+                          [type]="field.type"
+                          [formControlName]="field.formControlName"
+                          [placeholder]="field.placeholder"
+                        />
+                      </mat-form-field>
+                }
+                <div id="bottom">
+                    <div id="bottom-left">
+                        <div class="" class="row">
+                            <mat-form-field appearance="outline" style="width: 100%;">
+                                <mat-label for="country">gender:</mat-label>
+    
+                                <mat-select name="industry" formControlName="gender">
+                                    <mat-option value="Male">Male</mat-option>
+                                    <mat-option value="Female">Female</mat-option>
+                                </mat-select>
+                            </mat-form-field>
+                        </div>                      
+                        <div class="row">
+                            <mat-form-field appearance="outline" style="width: 100%;">
+                                <mat-label for="country">Role:</mat-label>
+    
+                                <mat-select name="industry" formControlName="role">
+                                    <mat-option value="Junior">Junior</mat-option>
+                                    <mat-option value="Senior">Senior</mat-option>
+                                </mat-select>
+                            </mat-form-field>
+                        </div>
+                    </div>
+              
+    
+                    <!-- <label for="townborn">createdDate</label>
+                    <div>
+                        <input formControlName="createdDate" type="date" id="dateofbirth">
+    
+                    </div> -->
+                
+                    <div id="bottom-right">
+                        <div >   
+                            <mat-form-field appearance="outline" style="width: 100%;">
+                                <mat-label for="country">Parent Department:</mat-label>
+    
+                                <mat-select name="industry" [(value)]="parentDepartmentId" (click)="getParentDepartmentList()" (selectionChange)="getChildDepartmentByParentId($event)">                                   
+                                    <mat-option *ngFor="let item of parentDepartmentList"  [value]="item.departmentId">{{item.departmentName}}</mat-option>
+                                </mat-select>
+                            </mat-form-field>
+    
+                        </div>
+                        <div>
+                            <mat-form-field appearance="outline" style="width: 100%;">
+                                <mat-label for="country">child Department:</mat-label>
+    
+                                <mat-select name="industry" formControlName="deptId">
+                                    <mat-option *ngFor="let item of childDepartmentListByParentId" [value]="item.childDeptId">{{item.departmentName}}</mat-option>
+                                    
+                                </mat-select>
+                            </mat-form-field>                           
+                        </div>
+                    </div>
+                </div>
+    
+               
+    
+        <!-- </div>
+    
+    </div> -->
+</form>
+</mat-dialog-content>
+
+<mat-dialog-actions id="btns-area">
+    <button mat-button mat-dialog-close (click)="employeeData?.employeeId === 0 ? onAddEmployee() : updateEmployee()">Submit</button>
+    <button mat-button mat-dialog-close *ngIf="employeeData?.employeeId !== 0" id="delete-btn" (click)="deleteEmployee()">Delete</button>
+</mat-dialog-actions>
+

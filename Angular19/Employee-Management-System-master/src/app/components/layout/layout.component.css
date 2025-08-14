@@ -1,0 +1,42 @@
+.example-container {
+    width: 400px;
+    height: 200px;
+    margin: 12px;
+    border: 1px solid #555;
+  }
+  
+  /* mat-drawer-content {
+    padding: 12px;
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-start;
+  } */
+  
+#side-bar {
+  width: 20%;
+  padding-top: 10px;
+  background-color: rgb(240, 240, 240);
+}
+
+.side-bar-btn {
+  width: 100%;
+  border-radius: 0;
+  color: black !important;
+  font-family: 'Arial', sans-serif;
+  margin: 5px;
+}
+
+.side-bar-btn:hover {
+  background-color: #03d4aa;
+  color: white !important;
+}
+
+#side-bar-container {
+  background-color: white;
+}
+
+#toolbar {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+}

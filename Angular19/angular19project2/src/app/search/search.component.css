@@ -1,0 +1,10 @@
+#videos-container {
+    width: 60%;
+    margin: auto;
+    padding: 50px;
+}
+
+iframe {
+    border: 0;
+    border-radius: 10px;
+}

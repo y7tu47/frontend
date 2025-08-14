@@ -1,0 +1,10 @@
+#video-with-descreption {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+video {
+    padding-bottom: 5px;
+    border-radius: 5px;
+}

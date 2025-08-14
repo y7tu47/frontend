@@ -1,0 +1,14 @@
+<div id="floating-form-container">
+    <form class="floating-form">
+        <h2>Login</h2>
+        <div class="input-group">
+            <input [(ngModel)]="loginData.userName" type="email" name="userName" required>
+            <label>Email Address</label>
+        </div>
+        <div class="input-group">
+            <input [(ngModel)]="loginData.password" type="password" name="password" required>
+            <label>Password</label>
+        </div>
+        <button (click)="onSubmit(loginData)">Sign In</button>
+    </form>
+</div>

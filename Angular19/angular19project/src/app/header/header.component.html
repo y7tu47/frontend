@@ -1,0 +1,8 @@
+<input [placeholder]="placeHolder" [(ngModel)]="name">
+{{submittedName}}
+
+<button (click)="submit()">submit</button> 
+
+<div *ngIf="bool">clicked testtt</div>
+
+<div [ngClass] = "name" *ngFor="let i of count; let index">{{index}}{{name}}</div>
